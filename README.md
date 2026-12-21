@@ -30,7 +30,7 @@ Details are in [`velocity.py`](src/subsidence/velocity.py).
 
 ## Results: Houston-Galveston, Texas
 
-All 94 stations in the region with at least eight years of daily positions,
+All 94 stations in the region with at least eight years and 2,000 days of daily positions,
 from the Nevada Geodetic Laboratory archive (records to late 2026).
 Reproduce with `python experiments/run_all.py`.
 
@@ -49,7 +49,7 @@ Reproduce with `python experiments/run_all.py`.
 | Fastest | −19.8 ± 0.9 mm/yr (station MRHK, west of Houston) |
 | Median uncertainty | 1.0 mm/yr |
 
-The fastest station has dropped about 25 cm since 2014. The sinking is
+The fastest station has dropped about 25 cm since 2014 at its fitted rate. The sinking is
 concentrated to the west and north of the city; stations toward the coast and
 to the east are close to stable (left panel).
 
@@ -96,7 +96,7 @@ a step or a run of outliers would have been read as ground motion.
 
 ```bash
 pip install -e ".[dev]"
-pytest                                   # 14 tests, offline
+pytest                                   # 15 tests, offline
 python experiments/run_all.py            # downloads the station records, reproduces the above
 
 subsidence station TXLI
@@ -143,6 +143,12 @@ The station rates support the InSAR-based subsidence work in:
 > Rahaman, T. (2026). Satellite-Integrated Multi-Hazard Environmental Risk
 > Assessment Framework for Mining-Adjacent U.S. Communities Using InSAR and
 > GIS. *Journal of Sustainable Development and Policy*, 5(01), 110–135.
+
+## More
+
+- [Methods note](docs/METHODS.md)
+- [Runnable example](examples/quickstart.py)
+- [Changelog](CHANGELOG.md)
 
 ## License
 

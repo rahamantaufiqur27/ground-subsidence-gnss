@@ -9,7 +9,7 @@ The estimator here follows the MIDAS approach (Blewitt, Kreemer, Hammond and
 Gazeaux, 2016, *J. Geophys. Res. Solid Earth*, 121): take every pair of days
 one year apart, compute the slope of each pair, and use the median.
 
-- A one-year separation cancels the annual cycle exactly.
+- A one-year separation cancels the annual cycle.
 - A step contaminates only the pairs that straddle it, which are a minority
   the median ignores.
 - Outliers are discarded by a second pass that drops slopes more than two
